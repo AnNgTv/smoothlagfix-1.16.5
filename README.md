@@ -35,3 +35,7 @@ This project uses Gradle. To build the mod yourself:
 ./gradlew build
 ```
 The compiled JAR will be located in `build/libs/`.
+
+## Community & Support
+
+Need help, report a bug, or discuss this project? Join the [AnNgTv Community on Discord](https://discord.gg/5KvDH4UJcZ).
